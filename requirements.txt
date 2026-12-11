@@ -1,0 +1,9 @@
+pydantic>=2.7
+google-genai>=1.0      # Gemini SDK, used from Module 1 onward (only evaluator/llm.py imports it)
+python-dotenv>=1.0     # reads your key from .env
+httpx>=0.27            # plain HTTP client, used to call Jev (evaluator/decision.py)
+pypdf>=5.0             # reads the text layer of deck PDFs (Module 2)
+fpdf2>=2.8             # only to build synthetic test decks
+pillow>=10.0           # only to build the image-only test deck
+openpyxl>=3.1           # labelling sheet for real decks
+streamlit

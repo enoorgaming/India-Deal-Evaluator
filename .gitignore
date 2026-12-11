@@ -1,0 +1,23 @@
+# Secrets: your Anthropic API key lives here. Never commit it.
+.env
+
+# Local Python stuff
+.venv/
+__pycache__/
+*.pyc
+
+# API usage log (has your spend; keep local)
+logs/
+
+# pipeline state (your decisions, overrides)
+/data/
+
+# Real pitch decks belong to their companies: labels and results are shared, the PDFs aren't
+evals/data/real_decks/*.pdf
+evals/data/real_decks/labels_DRAFT.xlsx
+
+# Personal draft, not part of the project
+WRITEUP_DRAFT.md
+
+# Excel lock files
+~$*
